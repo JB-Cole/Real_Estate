@@ -72,8 +72,5 @@ Logs are saved to `logs/app.log` with timestamps, including training errors and 
 - The app assumes the uploaded dataset includes precomputed features (`Price_per_sqft`, `popular`, `property_age`, `recession`). Feature engineering is currently disabled.
 - Ensure column names match the expected format (e.g., `price` with lowercase).
 
-## Contributing
-Feel free to fork the repository and submit pull requests for improvements or bug fixes.
-
-## License
-[Add license information here if applicable, e.g., MIT License]
+## Streamlit App URL
+https://realestate-to4wu4thecss4uesiqjfu4.streamlit.app/
