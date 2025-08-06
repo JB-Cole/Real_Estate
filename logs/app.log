@@ -1,0 +1,30 @@
+INFO:root:Data cleaned successfully
+ERROR:root:Feature engineering error: 'Price'
+INFO:root:Data cleaned successfully
+ERROR:root:Feature engineering error: 'Price'
+INFO:root:Data cleaned successfully
+ERROR:root:Feature engineering error: 'Price'
+INFO:root:Data cleaned successfully
+INFO:root:Feature engineering completed
+ERROR:root:Model training error: "['Price'] not found in axis"
+INFO:root:Model trained and saved to model.pkl
+INFO:root:Model MSE: 4255414456.8970184
+INFO:root:Available columns in DataFrame: ['price', 'year_sold', 'property_tax', 'insurance', 'beds', 'baths', 'sqft', 'year_built', 'lot_size', 'basement', 'popular', 'recession', 'property_age', 'property_type_Condo']
+INFO:root:Model trained and saved to model.pkl
+INFO:root:Model MSE: 4255414456.8970184
+INFO:root:Model MAE: 47364.05610215054
+INFO:root:Available columns in DataFrame: ['price', 'year_sold', 'property_tax', 'insurance', 'beds', 'baths', 'sqft', 'year_built', 'lot_size', 'basement', 'popular', 'recession', 'property_age', 'property_type_Condo']
+INFO:root:Model trained and saved to model.pkl
+INFO:root:Model MSE: 4255414456.8970184
+INFO:root:Model MAE: 47364.05610215054
+INFO:root:Data cleaned successfully
+INFO:root:Feature engineering completed
+INFO:root:Data cleaned successfully
+INFO:root:Feature engineering completed
+INFO:root:Data cleaned successfully
+INFO:root:Feature engineering completed
+INFO:root:Data cleaned successfully
+INFO:root:Data cleaned successfully
+INFO:root:Data cleaned successfully
+INFO:root:Data cleaned successfully
+INFO:root:Data cleaned successfully
